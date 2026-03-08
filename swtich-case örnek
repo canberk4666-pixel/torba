@@ -1,0 +1,62 @@
+namespace torba
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            //SORU : Kullanıcının torbadan çektiği topun sayısına göre rengini bulan programı yazın.
+
+            Console.WriteLine("Üstünde 1-9 a kadar sayı olan bir top çekin.");
+            int cekim = Convert.ToInt32(Console.ReadLine()); 
+
+            switch (cekim)
+            {
+
+                case 1:
+                    Console.WriteLine("Kırmızı renkli topu seçtiniz.");
+                    break;
+
+                case 2:
+                    Console.WriteLine("Mavi renkli topu seçtiniz.");
+                    break;
+
+                case 3:
+                    Console.WriteLine("Mor renkli topu seçtiniz.");
+                    break;
+
+                case 4:
+                    Console.WriteLine("Sarı renkli topu seçtiniz.");
+                    break;
+
+                case 5:
+                    Console.WriteLine("Siyah renkli topu seçtiniz.");
+                    break;
+
+                case 6:
+                    Console.WriteLine("Yeşil renkli topu seçtiniz.");
+                    break;
+
+                case 7:
+                    Console.WriteLine("Kahverengi renkli topu seçtiniz.");
+                    break;
+
+                case 8:
+                    Console.WriteLine("Beyaz renkli topu seçtiniz.");
+                    break;
+
+                case 9:
+                    Console.WriteLine("Turuncu renkli topu seçtiniz.");
+                    break;
+
+                default:
+                    Console.WriteLine("Bu seçimle ilgili bir top rengi yok tekrardan deneyin!.");
+                    break;
+                   
+            }
+            Console.ReadKey();
+
+
+
+        }
+    }
+}
